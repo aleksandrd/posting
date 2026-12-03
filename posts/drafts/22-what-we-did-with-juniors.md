@@ -14,6 +14,7 @@ Agents take entry-level work first, which leaves the question of where future le
 | Theme | Scaling engineering through managers, with AI-driven software delivery |
 | Format | Text |
 | Length | About 550 characters before the open slots are filled |
+| Card | #23 |
 
 ## Sources
 

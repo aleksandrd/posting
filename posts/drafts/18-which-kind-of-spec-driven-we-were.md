@@ -14,6 +14,7 @@ I place our approach at Docupace on a known scale of spec-driven work and name o
 | Theme | AI-driven software delivery |
 | Format | Text |
 | Length | About 650 characters before the open slots are filled |
+| Card | #19 |
 
 ## Sources
 

@@ -14,6 +14,7 @@ My first post in 12 years. A career coach told me to post, and I treated the adv
 | Theme | Career signal, with AI-driven software delivery |
 | Format | Text only |
 | Length | About 1,420 characters |
+| Card | #1 |
 
 ## Sources
 

@@ -14,6 +14,7 @@ The Dyninno restructure, told through the hardest decision in it.
 | Theme | Scaling engineering through managers |
 | Format | Carousel or text |
 | Length | About 750 characters before the open slots are filled |
+| Card | #13 |
 
 ## Sources
 

@@ -14,6 +14,7 @@ New and fast-growing AI development tools, each with one verdict: whether I woul
 | Theme | AI-driven software delivery |
 | Format | Text |
 | Length | About 250 characters before the open slots are filled |
+| Card | #28 |
 
 ## Sources
 

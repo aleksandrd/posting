@@ -14,6 +14,7 @@ My first team was at CubeCamp, where I was a co-founder and the team grew from 2
 | Theme | Scaling engineering through managers |
 | Format | Text |
 | Length | About 350 characters before the open slots are filled |
+| Card | #8 |
 
 ## Sources
 

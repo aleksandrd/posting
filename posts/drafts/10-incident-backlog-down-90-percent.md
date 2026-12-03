@@ -14,6 +14,7 @@ The support operation before and after. It can also carry the supplier angle: wh
 | Theme | Delivery in regulated SaaS |
 | Format | Carousel, 6 slides |
 | Length | About 650 characters before the open slots are filled |
+| Card | #11 |
 
 ## Sources
 

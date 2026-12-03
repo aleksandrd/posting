@@ -14,6 +14,7 @@ Leaders ask which AI vendor to pick. Our framework did not depend on one tool. T
 | Theme | AI-driven software delivery |
 | Format | Text |
 | Length | About 550 characters before the open slots are filled |
+| Card | #33 |
 
 ## Sources
 

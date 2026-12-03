@@ -14,6 +14,7 @@ An honest inventory of the AI rollout. The "what broke" list is the part readers
 | Theme | AI-driven software delivery |
 | Format | Text |
 | Length | About 650 characters before the open slots are filled |
+| Card | #20 |
 
 ## Sources
 

@@ -14,6 +14,7 @@ How to use AI for a simple case that makes a big impression: a small game built 
 | Theme | Personal, with AI-driven software delivery |
 | Format | Text with up to 5 images |
 | Length | About 2,160 characters |
+| Card | #17 |
 
 ## Sources
 

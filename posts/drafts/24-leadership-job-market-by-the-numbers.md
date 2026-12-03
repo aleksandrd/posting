@@ -14,6 +14,7 @@ A monthly snapshot from my own job tracker. I state the method and its skew towa
 | Theme | Career signal and job market |
 | Format | Text with one chart |
 | Length | About 700 characters before the open slots are filled |
+| Card | #25 |
 
 ## Sources
 

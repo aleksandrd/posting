@@ -14,6 +14,7 @@ Agents produce code faster than engineers can review it. So we reviewed the spec
 | Theme | AI-driven software delivery |
 | Format | Text |
 | Length | About 600 characters before the open slots are filled |
+| Card | #12 |
 
 ## Sources
 

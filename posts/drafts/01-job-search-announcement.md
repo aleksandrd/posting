@@ -14,6 +14,7 @@ The public announcement of my search: status and target in the first line, proof
 | Theme | Career signal |
 | Format | Text plus a photo |
 | Length | About 1,670 characters |
+| Card | #2 |
 
 ## Sources
 

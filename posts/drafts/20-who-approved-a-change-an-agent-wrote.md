@@ -14,6 +14,7 @@ How approval and traceability worked when agents wrote code in a regulated compa
 | Theme | Delivery in regulated SaaS, with AI-driven software delivery |
 | Format | Text |
 | Length | About 450 characters before the open slots are filled |
+| Card | #21 |
 
 ## Sources
 

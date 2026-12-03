@@ -14,6 +14,7 @@ A second post from the interview with a former CTO (post 17). He says vacancies 
 | Theme | Career signal and job market |
 | Format | Text |
 | Length | About 600 characters before the open slots are filled |
+| Card | #31 |
 
 ## Sources
 

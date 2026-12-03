@@ -14,6 +14,7 @@ One decision, artefact or mistake per note. Very little first-hand evidence on t
 | Theme | AI-driven software delivery |
 | Format | Short text, numbered |
 | Length | About 350 characters before the open slots are filled |
+| Card | #22 |
 
 ## Sources
 

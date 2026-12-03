@@ -14,6 +14,7 @@ Almost nobody publishes cost per feature for agent-assisted work. I will, if the
 | Theme | AI-driven software delivery |
 | Format | Text |
 | Length | About 350 characters before the open slots are filled |
+| Card | #27 |
 
 ## Sources
 

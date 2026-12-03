@@ -14,6 +14,7 @@ One story from my years as a technical co-founder. What went wrong, what I did a
 | Theme | Personal |
 | Format | Text |
 | Length | About 150 characters before the open slots are filled |
+| Card | #14 |
 
 ## Sources
 

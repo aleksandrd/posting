@@ -14,6 +14,7 @@ A keep list and a drop list, with one reason per tool. I name the tools, which a
 | Theme | AI-driven software delivery |
 | Format | Text |
 | Length | About 500 characters before the open slots are filled |
+| Card | #10 |
 
 ## Sources
 

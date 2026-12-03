@@ -14,6 +14,7 @@ A practical question leaders are stuck on. My case has both sides: specs written
 | Theme | AI-driven software delivery |
 | Format | Text |
 | Length | About 400 characters before the open slots are filled |
+| Card | #29 |
 
 ## Sources
 

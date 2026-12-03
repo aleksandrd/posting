@@ -14,6 +14,7 @@ When a major report lands (DX quarterly, Thoughtworks Technology Radar, Octovers
 | Theme | AI-driven software delivery |
 | Format | Text with a source link |
 | Length | About 200 characters before the open slots are filled |
+| Card | #24 |
 
 ## Sources
 

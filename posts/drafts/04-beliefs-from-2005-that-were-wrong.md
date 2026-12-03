@@ -14,6 +14,7 @@ Twenty years took me from telecom billing developer to Head of Engineering. I te
 | Theme | Personal |
 | Format | Text |
 | Length | About 300 characters before the open slots are filled |
+| Card | #5 |
 
 ## Sources
 

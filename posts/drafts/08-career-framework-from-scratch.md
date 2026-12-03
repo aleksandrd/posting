@@ -14,6 +14,7 @@ What was in the framework: roles, levels, ownership areas and progression tracks
 | Theme | Scaling engineering through managers |
 | Format | Carousel, 7 slides |
 | Length | About 550 characters before the open slots are filled |
+| Card | #9 |
 
 ## Sources
 

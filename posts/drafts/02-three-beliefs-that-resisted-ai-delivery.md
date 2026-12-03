@@ -14,6 +14,7 @@ The pushback story. Three beliefs resisted the change: engineers who thought AI 
 | Theme | AI-driven software delivery |
 | Format | Text |
 | Length | About 1,130 characters |
+| Card | #3 |
 
 ## Sources
 

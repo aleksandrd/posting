@@ -14,6 +14,7 @@ Patterns from my own search, with counts: "CTO" posts that are really founder pr
 | Theme | Career signal and job market |
 | Format | Carousel or text |
 | Length | About 1,000 characters before the open slots are filled |
+| Card | #7 |
 
 ## Sources
 

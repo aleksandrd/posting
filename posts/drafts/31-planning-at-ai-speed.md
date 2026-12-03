@@ -14,6 +14,7 @@ Annual budgets, sprint planning and commitments were built for slower delivery. 
 | Theme | AI-driven software delivery |
 | Format | Carousel |
 | Length | About 600 characters before the open slots are filled |
+| Card | #32 |
 
 ## Sources
 

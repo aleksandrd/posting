@@ -14,6 +14,7 @@ I thank one person and say exactly what they did. Either a mentor of mine or one
 | Theme | Scaling engineering through managers |
 | Format | Text plus photo |
 | Length | About 300 characters before the open slots are filled |
+| Card | #6 |
 
 ## Sources
 

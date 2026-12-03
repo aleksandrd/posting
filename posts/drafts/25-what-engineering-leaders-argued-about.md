@@ -14,6 +14,7 @@ Two or three debates from the last two weeks and where I stand on each. A positi
 | Theme | AI-driven software delivery and Scaling engineering through managers |
 | Format | Text |
 | Length | About 650 characters before the open slots are filled |
+| Card | #26 |
 
 ## Sources
 

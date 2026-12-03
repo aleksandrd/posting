@@ -14,6 +14,7 @@ One real question from my current interviews and the answer I gave.
 | Theme | Career signal |
 | Format | Text |
 | Length | About 200 characters before the open slots are filled |
+| Card | #16 |
 
 ## Sources
 

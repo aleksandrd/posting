@@ -14,6 +14,7 @@ The case study of the spec-driven AI rollout, told as one story: the six-month p
 | Theme | AI-driven software delivery |
 | Format | Text with one chart first, carousel version later |
 | Length | About 1,630 characters, carousel of 8 slides later |
+| Card | #4 |
 
 ## Sources
 

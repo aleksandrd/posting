@@ -14,6 +14,7 @@ Three parts: the craft I have, how AI multiplies it, and how my use changed as t
 | Theme | AI-driven software delivery |
 | Format | Text |
 | Length | About 600 characters before the open slots are filled |
+| Card | #30 |
 
 ## Sources
 

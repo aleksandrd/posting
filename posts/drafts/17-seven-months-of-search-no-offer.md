@@ -14,6 +14,7 @@ A response post to an 88-minute interview I watched with a former CTO. Four of h
 | Theme | Career signal and job market |
 | Format | Text, response post |
 | Length | About 1,800 characters |
+| Card | #18 |
 
 ## Sources
 

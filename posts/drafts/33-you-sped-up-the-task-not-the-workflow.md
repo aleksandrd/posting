@@ -14,6 +14,7 @@ AI productivity claims often do not show up in delivery. Our cycle time moved be
 | Theme | AI-driven software delivery |
 | Format | Text |
 | Length | About 500 characters before the open slots are filled |
+| Card | #34 |
 
 ## Sources
 

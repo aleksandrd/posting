@@ -14,6 +14,7 @@ A checklist post built on the acquired product migration: what I look at first w
 | Theme | Delivery in regulated SaaS |
 | Format | Carousel, 7 slides |
 | Length | About 400 characters before the open slots are filled |
+| Card | #15 |
 
 ## Sources
 
