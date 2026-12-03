@@ -1,0 +1,20 @@
+# label | feed url   (RSS or Atom). Lines starting with # are ignored.
+# These URLs were not live-tested when the file was written.
+# The first run prints "FAILED <label>" for any that are wrong: fix or delete those lines.
+Pragmatic Engineer | https://newsletter.pragmaticengineer.com/feed
+Refactoring (Luca Rossi) | https://refactoring.fm/feed
+Engineering Leadership (Gregor Ojstersek) | https://newsletter.eng-leadership.com/feed
+Engineering Enablement (DX) | https://newsletter.getdx.com/feed
+Tech Manager Weekly (CTO Craft) | https://www.techmanagerweekly.com/rss/
+LeadDev | https://leaddev.com/feed
+Irrational Exuberance (Will Larson) | https://lethain.com/feeds/
+Charity Majors | https://charity.wtf/feed/
+Kent Beck (Tidy First) | https://tidyfirst.substack.com/feed
+Addy Osmani | https://addyosmani.com/rss.xml
+Simon Willison | https://simonwillison.net/atom/everything/
+Martin Fowler / Thoughtworks | https://martinfowler.com/feed.atom
+Latent Space | https://www.latent.space/feed
+InfoQ | https://feed.infoq.com/
+Lobsters: practices | https://lobste.rs/t/practices.rss
+Lobsters: vibecoding | https://lobste.rs/t/vibecoding.rss
+arXiv software engineering | https://rss.arxiv.org/rss/cs.SE
