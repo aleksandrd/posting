@@ -9,11 +9,11 @@ The pushback story. Three beliefs resisted the change: engineers who thought AI 
 | Field | Value |
 | --- | --- |
 | ID | 02 |
-| Status | Draft |
+| Status | Ready |
 | Planned date | Thu 10 Dec 2026 |
 | Theme | AI-driven software delivery |
-| Format | Text |
-| Length | About 1,130 characters |
+| Format | Text with one optional picture |
+| Length | About 1,270 characters |
 | Card | #3 |
 
 ## Sources
@@ -24,6 +24,8 @@ The pushback story. Three beliefs resisted the change: engineers who thought AI 
 ## Post text
 
 The hardest part of moving 50+ engineers to AI-driven delivery wasn't the AI. It was three things people were sure about.
+
+This was regulated wealthtech software: 400,000+ users, 6 product teams, legacy code, and client deadlines that came with financial penalties.
 
 Engineers were sure AI can't handle our legacy code. So we started with the legacy code. AI read an acquired product and turned it into a full list of operations, calls and parameters, and that list became the spec for rebuilding it on our stack. It's hard to argue with a working spec.
 
@@ -37,8 +39,9 @@ The tools were the easy part. They usually are. Which belief is slowing AI adopt
 
 ## Media
 
-None. Text only.
+Optional: [three-beliefs.png](../media/02-three-beliefs-that-resisted-ai-delivery/three-beliefs.png), a 1080x1350 card with the three beliefs.
 
 ## To do before posting
 
-- Final read-through.
+- Decide: with the card or text only.
+- Read it aloud and rewrite the first two lines in my own words.
