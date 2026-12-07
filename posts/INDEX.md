@@ -1,19 +1,20 @@
 # Posts: index
 
-Last updated 3 Dec 2026. 34 posts: 0 posted, 1 ready, 33 drafts, 0 ideas.
+Last updated 7 Dec 2026. 34 posts: 0 posted, 4 ready, 30 drafts, 0 ideas.
 
 ## Ready
 
 | ID | Post | Planned | Format |
 | --- | --- | --- | --- |
 | 00 | [I ran my coach's LinkedIn advice like an engineering project](ready/00-coach-advice-run-as-a-project.md) | Wed 2 Dec 2026 | Text only |
+| 01 | [Looking for my next role: CTO, VP Engineering or Head of Engineering](ready/01-job-search-announcement.md) | Tue 8 Dec 2026 | Text plus a photo |
+| 02 | [The hardest part of moving 50+ engineers to AI-driven delivery wasn't the AI](ready/02-three-beliefs-that-resisted-ai-delivery.md) | Thu 10 Dec 2026 | Text with one optional picture |
+| 16 | [My wife's birthday present was a video game I built with an AI agent](ready/16-birthday-game-for-my-wife.md) | Open | Text with up to 4 images |
 
 ## Drafts
 
 | ID | Post | Planned | Format |
 | --- | --- | --- | --- |
-| 01 | [Looking for my next role: CTO, VP Engineering or Head of Engineering](drafts/01-job-search-announcement.md) | Tue 8 Dec 2026 | Text plus a photo |
-| 02 | [The hardest part of moving 50+ engineers to AI-driven delivery wasn't the AI](drafts/02-three-beliefs-that-resisted-ai-delivery.md) | Thu 10 Dec 2026 | Text |
 | 03 | [How 50+ engineers cut cycle time from about four weeks to about two](drafts/03-four-weeks-to-two-case-study.md) | Tue 15 Dec 2026 | Text with one chart first, carousel version later |
 | 04 | [What I was sure about as a software engineer in 2005, and wrong](drafts/04-beliefs-from-2005-that-were-wrong.md) | Thu 17 Dec 2026 | Text |
 | 05 | [A year-end thank-you to one person, by name](drafts/05-year-end-shout-out.md) | Tue 22 Dec 2026 | Text plus photo |
@@ -27,7 +28,6 @@ Last updated 3 Dec 2026. 34 posts: 0 posted, 1 ready, 33 drafts, 0 ideas.
 | 13 | [My biggest professional failure](drafts/13-biggest-professional-failure.md) | Thu 28 Jan 2027 | Text |
 | 14 | [We absorbed an acquired product in 6 months. What I check first when I inherit a codebase](drafts/14-what-i-check-first-in-an-inherited-codebase.md) | Tue 2 Feb 2027 | Carousel, 7 slides |
 | 15 | [The interview question that caught me off guard, and what I answered](drafts/15-interview-question-that-caught-me-off-guard.md) | Thu 4 Feb 2027 | Text |
-| 16 | [My wife's birthday present was a video game I built with an AI agent](drafts/16-birthday-game-for-my-wife.md) | Open | Text with up to 5 images |
 | 17 | [Seven months of search, no offer: four points from a former CTO's account](drafts/17-seven-months-of-search-no-offer.md) | Open | Text, response post |
 | 18 | [Which kind of spec-driven we were, and where specs were overkill](drafts/18-which-kind-of-spec-driven-we-were.md) | Open | Text |
 | 19 | [What changed, what didn't, what broke, what next](drafts/19-what-changed-what-broke-what-next.md) | Open | Text |
